@@ -1,6 +1,4 @@
-Hi, I'm Kai.
-
-Former broadcast journalist. Now writing about AI, talking to developers and experimenting with code.
+Hi, I'm Kai. Former broadcast journalist. Now writing about AI, talking to developers and experimenting with code.
 
 Interested in the AI ecosystem, particularly AI agents, robotics, AI for science and open-source projects.
 
