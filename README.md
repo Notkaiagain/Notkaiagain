@@ -4,7 +4,7 @@ Interested in the AI ecosystem, particularly AI agents, robotics, AI for science
 
 Currently building
 
-- Global PR Workbench — Media monitoring and reputation intelligence
+- [Global PR Workbench](https://github.com/Notkaiagain/global-pr-workbench) — Media monitoring and reputation intelligence
 - GEO Intelligence — Brand visibility in AI search
 - AI Research Tools — Tools for research and journalism
 
